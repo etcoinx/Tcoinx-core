@@ -1,0 +1,18 @@
+{
+  "project": "TCoinX",
+  "ticker": "TCX",
+  "network_model": "independent_bitcoin_inspired_pow",
+  "units_per_coin": 100000000,
+  "max_money_tcx": 15000000,
+  "max_money_base_units": 1500000000000000,
+  "initial_subsidy_tcx": 50,
+  "initial_subsidy_base_units": 5000000000,
+  "halving_interval_blocks": 150000,
+  "founder_share_percent": 10,
+  "miner_share_percent": 90,
+  "founder_allocation_target_tcx": 1500000,
+  "miner_allocation_target_tcx": 13500000,
+  "founder_vesting_years": 4,
+  "founder_vesting_start": "TBD",
+  "status": "proposed_not_consensus_activated"
+}
